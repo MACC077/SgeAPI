@@ -1,0 +1,159 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USUARIO\\source\\repos\\SGEAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}|SGEAPI.csproj|c:\\users\\usuario\\source\\repos\\sgeapi\\controllers\\empleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}|SGEAPI.csproj|solutionrelative:controllers\\empleadocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}|SGEAPI.csproj|c:\\users\\usuario\\source\\repos\\sgeapi\\repositories\\empleadorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}|SGEAPI.csproj|solutionrelative:repositories\\empleadorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}|SGEAPI.csproj|c:\\users\\usuario\\source\\repos\\sgeapi\\dtos\\empleado\\empleadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}|SGEAPI.csproj|solutionrelative:dtos\\empleado\\empleadodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}|SGEAPI.csproj|c:\\users\\usuario\\source\\repos\\sgeapi\\dtos\\cargo\\cargodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}|SGEAPI.csproj|solutionrelative:dtos\\cargo\\cargodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}|SGEAPI.csproj|c:\\users\\usuario\\source\\repos\\sgeapi\\controllers\\cargocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}|SGEAPI.csproj|solutionrelative:controllers\\cargocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}|SGEAPI.csproj|c:\\users\\usuario\\source\\repos\\sgeapi\\controllers\\departamentocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}|SGEAPI.csproj|solutionrelative:controllers\\departamentocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}|SGEAPI.csproj|c:\\users\\usuario\\source\\repos\\sgeapi\\repositories\\departamentorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}|SGEAPI.csproj|solutionrelative:repositories\\departamentorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}|SGEAPI.csproj|c:\\users\\usuario\\source\\repos\\sgeapi\\repositories\\cargorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}|SGEAPI.csproj|solutionrelative:repositories\\cargorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 246,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CargoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\SGEAPI\\Repositories\\CargoRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\CargoRepository.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\SGEAPI\\Repositories\\CargoRepository.cs",
+              "RelativeToolTip": "Repositories\\CargoRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T02:46:42.518Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DepartamentoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\SGEAPI\\Repositories\\DepartamentoRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\DepartamentoRepository.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\SGEAPI\\Repositories\\DepartamentoRepository.cs",
+              "RelativeToolTip": "Repositories\\DepartamentoRepository.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAApwBEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T02:22:38.169Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmpleadoController.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\SGEAPI\\Controllers\\EmpleadoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmpleadoController.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\SGEAPI\\Controllers\\EmpleadoController.cs",
+              "RelativeToolTip": "Controllers\\EmpleadoController.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAgwD4AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T02:41:35.115Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmpleadoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\SGEAPI\\Repositories\\EmpleadoRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\EmpleadoRepository.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\SGEAPI\\Repositories\\EmpleadoRepository.cs",
+              "RelativeToolTip": "Repositories\\EmpleadoRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBgAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T03:26:39.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EmpleadoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\SGEAPI\\DTOs\\Empleado\\EmpleadoDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Empleado\\EmpleadoDTO.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\SGEAPI\\DTOs\\Empleado\\EmpleadoDTO.cs",
+              "RelativeToolTip": "DTOs\\Empleado\\EmpleadoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T03:25:27.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CargoDTO.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\SGEAPI\\DTOs\\Cargo\\CargoDTO.cs",
+              "RelativeDocumentMoniker": "DTOs\\Cargo\\CargoDTO.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\SGEAPI\\DTOs\\Cargo\\CargoDTO.cs",
+              "RelativeToolTip": "DTOs\\Cargo\\CargoDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T03:25:21.03Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DepartamentoController.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\SGEAPI\\Controllers\\DepartamentoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DepartamentoController.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\SGEAPI\\Controllers\\DepartamentoController.cs",
+              "RelativeToolTip": "Controllers\\DepartamentoController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T02:33:03.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CargoController.cs",
+              "DocumentMoniker": "C:\\Users\\USUARIO\\source\\repos\\SGEAPI\\Controllers\\CargoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CargoController.cs",
+              "ToolTip": "C:\\Users\\USUARIO\\source\\repos\\SGEAPI\\Controllers\\CargoController.cs",
+              "RelativeToolTip": "Controllers\\CargoController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T02:32:46.801Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

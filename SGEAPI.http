@@ -1,0 +1,6 @@
+@SGEAPI_HostAddress = http://localhost:5149
+
+GET {{SGEAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

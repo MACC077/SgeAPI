@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SGEAPI", "SGEAPI.csproj", "{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1807291F-7B28-42B3-8C3A-9DF7AE0A2017}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DEC6ECFD-31C6-449A-A08B-C2CDB758876E}
+	EndGlobalSection
+EndGlobal
